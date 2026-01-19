@@ -109,3 +109,4 @@ Entry 2 on 2026-01-20 at 15:56 | Fixed assignment bug
 Entry 3 on 2026-01-20 at 20:04 | Fixed assignment bug
 Entry 4 on 2026-01-20 at 16:43 | Optimized loop
 Entry 1 on 2026-01-19 at 10:16 | Applied professor feedback
+Entry 2 on 2026-01-19 at 09:17 | Fixed assignment bug
