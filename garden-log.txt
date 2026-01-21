@@ -99,3 +99,4 @@ Entry 3 on 2026-01-22 at 09:00 | Sketched algorithm
 Entry 4 on 2026-01-22 at 15:27 | Fixed assignment bug
 Entry 5 on 2026-01-22 at 20:00 | Debugged error
 Entry 1 on 2026-01-21 at 09:50 | Added lecture notes
+Entry 2 on 2026-01-21 at 18:10 | Updated project plan
