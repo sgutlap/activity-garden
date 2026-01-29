@@ -75,3 +75,4 @@ Entry 5 on 2026-01-30 at 13:57 | Fixed assignment bug
 Entry 6 on 2026-01-30 at 15:21 | Updated project plan
 Entry 7 on 2026-01-30 at 11:53 | Sketched algorithm
 Entry 1 on 2026-01-29 at 12:01 | Updated project plan
+Entry 2 on 2026-01-29 at 17:32 | Reviewed code
