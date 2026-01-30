@@ -73,3 +73,4 @@ Entry 3 on 2026-01-30 at 18:21 | Updated project plan
 Entry 4 on 2026-01-30 at 12:26 | Wrote test cases
 Entry 5 on 2026-01-30 at 13:57 | Fixed assignment bug
 Entry 6 on 2026-01-30 at 15:21 | Updated project plan
+Entry 7 on 2026-01-30 at 11:53 | Sketched algorithm
