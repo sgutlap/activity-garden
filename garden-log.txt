@@ -71,3 +71,4 @@ Entry 1 on 2026-01-30 at 20:06 | Refactored code section
 Entry 2 on 2026-01-30 at 13:42 | Applied professor feedback
 Entry 3 on 2026-01-30 at 18:21 | Updated project plan
 Entry 4 on 2026-01-30 at 12:26 | Wrote test cases
+Entry 5 on 2026-01-30 at 13:57 | Fixed assignment bug
