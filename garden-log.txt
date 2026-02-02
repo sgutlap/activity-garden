@@ -63,3 +63,4 @@ Entry 3 on 2026-02-03 at 15:27 | Added lecture notes
 Entry 4 on 2026-02-03 at 18:18 | Added lecture notes
 Entry 1 on 2026-02-02 at 15:36 | Wrote test cases
 Entry 2 on 2026-02-02 at 08:54 | Debugged error
+Entry 3 on 2026-02-02 at 14:45 | Refactored code section
