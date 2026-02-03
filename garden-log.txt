@@ -58,3 +58,4 @@ Entry 4 on 2026-02-04 at 11:47 | Fixed assignment bug
 Entry 5 on 2026-02-04 at 18:04 | Refactored code section
 Entry 6 on 2026-02-04 at 14:17 | Added lecture notes
 Entry 1 on 2026-02-03 at 18:01 | Updated project plan
+Entry 2 on 2026-02-03 at 16:41 | Wrote test cases
