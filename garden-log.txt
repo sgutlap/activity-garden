@@ -52,3 +52,4 @@ Entry 1 on 2026-02-05 at 15:53 | Updated project plan
 Entry 2 on 2026-02-05 at 11:25 | Optimized loop
 Entry 3 on 2026-02-05 at 20:17 | Applied professor feedback
 Entry 1 on 2026-02-04 at 10:06 | Optimized loop
+Entry 2 on 2026-02-04 at 09:23 | Fixed assignment bug
