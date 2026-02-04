@@ -56,3 +56,4 @@ Entry 2 on 2026-02-04 at 09:23 | Fixed assignment bug
 Entry 3 on 2026-02-04 at 08:30 | Fixed assignment bug
 Entry 4 on 2026-02-04 at 11:47 | Fixed assignment bug
 Entry 5 on 2026-02-04 at 18:04 | Refactored code section
+Entry 6 on 2026-02-04 at 14:17 | Added lecture notes
