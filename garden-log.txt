@@ -50,3 +50,4 @@ Entry 5 on 2026-02-06 at 08:22 | Updated project plan
 Entry 6 on 2026-02-06 at 15:49 | Sketched algorithm
 Entry 1 on 2026-02-05 at 15:53 | Updated project plan
 Entry 2 on 2026-02-05 at 11:25 | Optimized loop
+Entry 3 on 2026-02-05 at 20:17 | Applied professor feedback
