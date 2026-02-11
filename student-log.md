@@ -30,3 +30,4 @@ Entry 2 |  22:57:00 | Debug session
 Entry 1 |  22:06:00 | Debug session
 Entry 2 |  16:15:00 | Assignment progress
 Entry 1 |  20:29:00 | Refactor small part
+Entry 1 |  17:57:00 | Project milestone
