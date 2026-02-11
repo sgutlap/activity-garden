@@ -106,3 +106,4 @@ Entry 2 |  23:39:00 | Project milestone
 Entry 1 |  11:57:00 | Assignment progress
 Entry 1 |  12:48:00 | Fix lint error
 Entry 2 |  17:08:00 | Try new approach
+Entry 3 |  15:37:00 | Readme update
