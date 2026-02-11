@@ -15,3 +15,4 @@ Entry 2 |  18:28:00 | Assignment progress
 Entry 1 |  10:33:00 | Readme update
 Entry 2 |  20:04:00 | Experiment with idea
 Entry 1 |  09:01:00 | Quick fix
+Entry 2 |  17:27:00 | Add comment/docs
