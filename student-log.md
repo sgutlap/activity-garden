@@ -1,2 +1,3 @@
 Entry 1 |  11:28:00 | Add test case
 Entry 2 |  11:12:00 | Quick fix
+Entry 1 |  09:04:00 | Debug session
