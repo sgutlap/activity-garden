@@ -2,3 +2,4 @@ Entry 1 |  11:28:00 | Add test case
 Entry 2 |  11:12:00 | Quick fix
 Entry 1 |  09:04:00 | Debug session
 Entry 2 |  13:32:00 | Typo fix
+Entry 3 |  14:35:00 | Update notes
