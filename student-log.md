@@ -11,3 +11,4 @@ Entry 1 |  16:19:00 | Add test case
 Entry 2 |  18:00:00 | Clean commit before break
 Entry 3 |  22:35:00 | Experiment with idea
 Entry 1 |  13:09:00 | Update notes
+Entry 2 |  18:28:00 | Assignment progress
