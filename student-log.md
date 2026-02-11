@@ -43,3 +43,4 @@ Entry 4 |  19:08:00 | Typo fix
 Entry 1 |  20:08:00 | Project milestone
 Entry 2 |  23:42:00 | Assignment progress
 Entry 3 |  22:39:00 | Try new approach
+Entry 1 |  12:50:00 | Readme update
