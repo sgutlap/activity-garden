@@ -7,3 +7,4 @@ Entry 4 |  22:38:00 | Add comment/docs
 Entry 5 |  21:36:00 | Project milestone
 Entry 1 |  11:02:00 | Debug session
 Entry 2 |  18:10:00 | Quick fix
+Entry 1 |  16:19:00 | Add test case
