@@ -25,3 +25,4 @@ Entry 2 |  18:17:00 | Add comment/docs
 Entry 1 |  14:58:00 | Add test case
 Entry 2 |  13:24:00 | Try new approach
 Entry 3 |  15:34:00 | Debug session
+Entry 1 |  17:23:00 | Assignment progress
