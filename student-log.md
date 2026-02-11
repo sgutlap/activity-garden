@@ -49,3 +49,4 @@ Entry 1 |  15:00:00 | Try new approach
 Entry 1 |  19:09:00 | Assignment progress
 Entry 2 |  18:45:00 | Readme update
 Entry 3 |  18:16:00 | Refactor small part
+Entry 1 |  15:29:00 | Add comment/docs
