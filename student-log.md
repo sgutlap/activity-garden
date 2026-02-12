@@ -41,3 +41,4 @@ Entry 2 |  21:51:00 | Project milestone
 Entry 3 |  23:45:00 | Typo fix
 Entry 4 |  19:08:00 | Typo fix
 Entry 1 |  20:08:00 | Project milestone
+Entry 2 |  23:42:00 | Assignment progress
