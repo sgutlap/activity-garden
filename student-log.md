@@ -51,3 +51,4 @@ Entry 2 |  18:45:00 | Readme update
 Entry 3 |  18:16:00 | Refactor small part
 Entry 1 |  15:29:00 | Add comment/docs
 Entry 2 |  19:22:00 | Implement helper function
+Entry 1 |  22:13:00 | Update notes
