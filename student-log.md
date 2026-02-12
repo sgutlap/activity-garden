@@ -94,3 +94,4 @@ Entry 2 |  22:28:00 | Project milestone
 Entry 3 |  19:09:00 | Readme update
 Entry 4 |  21:33:00 | Update notes
 Entry 5 |  21:18:00 | Update notes
+Entry 1 |  20:18:00 | Typo fix
