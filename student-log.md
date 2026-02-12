@@ -62,3 +62,4 @@ Entry 2 |  19:13:00 | Try new approach
 Entry 3 |  21:33:00 | Readme update
 Entry 4 |  18:14:00 | Project milestone
 Entry 1 |  11:59:00 | Implement helper function
+Entry 2 |  20:24:00 | Readme update
