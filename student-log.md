@@ -91,3 +91,4 @@ Entry 1 |  21:09:00 | Experiment with idea
 Entry 2 |  20:46:00 | Readme update
 Entry 1 |  20:47:00 | Experiment with idea
 Entry 2 |  22:28:00 | Project milestone
+Entry 3 |  19:09:00 | Readme update
