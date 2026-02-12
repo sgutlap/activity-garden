@@ -37,3 +37,4 @@ Entry 2 |  13:55:00 | Typo fix
 Entry 3 |  09:46:00 | Implement helper function
 Entry 4 |  15:18:00 | Try new approach
 Entry 1 |  21:13:00 | Add test case
+Entry 2 |  21:51:00 | Project milestone
