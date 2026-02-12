@@ -84,3 +84,4 @@ Entry 1 |  14:29:00 | Try new approach
 Entry 1 |  11:04:00 | Typo fix
 Entry 2 |  11:23:00 | Project milestone
 Entry 1 |  20:54:00 | Typo fix
+Entry 2 |  21:40:00 | Debug session
