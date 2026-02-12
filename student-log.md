@@ -59,3 +59,4 @@ Entry 1 |  19:13:00 | Assignment progress
 Entry 2 |  17:09:00 | Clean commit before break
 Entry 1 |  22:33:00 | Typo fix
 Entry 2 |  19:13:00 | Try new approach
+Entry 3 |  21:33:00 | Readme update
