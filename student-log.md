@@ -74,3 +74,4 @@ Entry 2 |  16:23:00 | Quick fix
 Entry 3 |  20:31:00 | Implement helper function
 Entry 4 |  21:29:00 | Refactor small part
 Entry 1 |  15:57:00 | Readme update
+Entry 1 |  19:40:00 | Update notes
