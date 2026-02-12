@@ -40,3 +40,4 @@ Entry 1 |  21:13:00 | Add test case
 Entry 2 |  21:51:00 | Project milestone
 Entry 3 |  23:45:00 | Typo fix
 Entry 4 |  19:08:00 | Typo fix
+Entry 1 |  20:08:00 | Project milestone
