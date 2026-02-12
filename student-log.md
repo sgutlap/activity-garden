@@ -77,3 +77,4 @@ Entry 1 |  15:57:00 | Readme update
 Entry 1 |  19:40:00 | Update notes
 Entry 2 |  09:56:00 | Debug session
 Entry 1 |  20:46:00 | Assignment progress
+Entry 1 |  19:10:00 | Implement helper function
