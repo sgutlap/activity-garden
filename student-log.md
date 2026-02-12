@@ -18,3 +18,4 @@ Entry 1 |  09:01:00 | Quick fix
 Entry 2 |  17:27:00 | Add comment/docs
 Entry 1 |  12:59:00 | Experiment with idea
 Entry 2 |  16:59:00 | Add comment/docs
+Entry 3 |  19:47:00 | Debug session
