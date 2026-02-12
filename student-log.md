@@ -4,3 +4,4 @@ Entry 1 |  09:04:00 | Debug session
 Entry 2 |  13:32:00 | Typo fix
 Entry 3 |  14:35:00 | Update notes
 Entry 4 |  22:38:00 | Add comment/docs
+Entry 5 |  21:36:00 | Project milestone
